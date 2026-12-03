@@ -1,0 +1,31 @@
+{
+    "display_name": "rws_h2_t2",
+    "file": "rws_h2_t2.qasm",
+    "circuit_class": "rank_width_separation",
+    "benchmark_set": "rank_width_separation",
+    "provenance": {
+        "generator": "scripts/generate_rank_width_separation.py",
+        "version": "0.10.4",
+        "parameters": {
+            "h": 2,
+            "t": 2
+        },
+        "description": "Complete binary tree of height 2 with a clique of 2 qubits per vertex."
+    },
+    "metrics": {
+        "qubits": 14,
+        "depth": 16,
+        "t_count": 14,
+        "pyzx_reduced_t_count": 14,
+        "gate_count": 73,
+        "cnot_count": 0,
+        "had_count": 28,
+        "cz_count": 31,
+        "treewidth": 3,
+        "rank_width": 1
+    },
+    "amplitude": {
+        "real": "TBC",
+        "imag": "TBC"
+    }
+}

@@ -482,6 +482,8 @@ def build_circuit_entry(
         "ccz_count",
         "seed",
         "sigma",
+        "treewidth",
+        "rank_width",
     )
 
     for field_name in optional_metric_fields:
