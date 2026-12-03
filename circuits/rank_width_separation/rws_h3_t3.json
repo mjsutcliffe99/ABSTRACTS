@@ -1,0 +1,31 @@
+{
+    "display_name": "rws_h3_t3",
+    "file": "rws_h3_t3.qasm",
+    "circuit_class": "rank_width_separation",
+    "benchmark_set": "rank_width_separation",
+    "provenance": {
+        "generator": "scripts/generate_rank_width_separation.py",
+        "version": "0.10.4",
+        "parameters": {
+            "h": 3,
+            "t": 3
+        },
+        "description": "Complete binary tree of height 3 with a clique of 3 qubits per vertex."
+    },
+    "metrics": {
+        "qubits": 45,
+        "depth": 33,
+        "t_count": 45,
+        "pyzx_reduced_t_count": 45,
+        "gate_count": 306,
+        "cnot_count": 0,
+        "had_count": 90,
+        "cz_count": 171,
+        "treewidth": 5,
+        "rank_width": 1
+    },
+    "amplitude": {
+        "real": "TBC",
+        "imag": "TBC"
+    }
+}
