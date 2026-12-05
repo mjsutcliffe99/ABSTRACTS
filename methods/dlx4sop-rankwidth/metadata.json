@@ -1,0 +1,9 @@
+{
+  "display_name": "dlx4sop (rank-width)",
+  "language": "c",
+  "implementation": "dlx4sop",
+  "simulation_type": "strong",
+  "accuracy_type": "exact",
+  "accelerator": "cpu",
+  "repository": "https://github.com/gaperez64/dlx4sop"
+}
